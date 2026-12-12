@@ -1,5 +1,21 @@
 # Changelog
 
+## [2.46.6](https://github.com/JorisJonkers-dev/n8n/compare/v2.46.5...v2.46.6) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update docker.io/n8nio/n8n docker tag to v2.48.1 ([#61](https://github.com/JorisJonkers-dev/n8n/issues/61)) ([d9d2da6](https://github.com/JorisJonkers-dev/n8n/commit/d9d2da6a4e12851ee9868592ee3e8fcb3f371314))
+* **deps:** update docker.io/n8nio/n8n docker tag to v2.48.2 ([#62](https://github.com/JorisJonkers-dev/n8n/issues/62)) ([1c80054](https://github.com/JorisJonkers-dev/n8n/commit/1c800542f57efdf36927b77e4c51e35577ff6205))
+* **deps:** update docker.io/n8nio/n8n docker tag to v2.48.4 ([#63](https://github.com/JorisJonkers-dev/n8n/issues/63)) ([fb3831b](https://github.com/JorisJonkers-dev/n8n/commit/fb3831b42aa6ccc556c492b24ad58778b074aa97))
+* **deps:** update docker.io/n8nio/n8n docker tag to v2.49.5 ([#67](https://github.com/JorisJonkers-dev/n8n/issues/67)) ([c3d436b](https://github.com/JorisJonkers-dev/n8n/commit/c3d436b187c2b3f7dbc919853888f0da5b21640f))
+* **deps:** update docker.io/n8nio/n8n docker tag to v2.50.0 ([#69](https://github.com/JorisJonkers-dev/n8n/issues/69)) ([4786824](https://github.com/JorisJonkers-dev/n8n/commit/47868246a0ee8f8eba6cf5493b6214ee84ad849a))
+* **deps:** update docker.io/n8nio/n8n docker tag to v2.50.1 ([#70](https://github.com/JorisJonkers-dev/n8n/issues/70)) ([e47ecd0](https://github.com/JorisJonkers-dev/n8n/commit/e47ecd04b347a2e9f4c09749c97581d8151f9991))
+* **deps:** update docker.io/n8nio/n8n docker tag to v2.50.2 ([#71](https://github.com/JorisJonkers-dev/n8n/issues/71)) ([a7805a5](https://github.com/JorisJonkers-dev/n8n/commit/a7805a5815e6fd5effdec28bf38bf2cf18b39f00))
+* **deps:** update docker.io/n8nio/n8n docker tag to v2.50.5 ([#73](https://github.com/JorisJonkers-dev/n8n/issues/73)) ([75a659e](https://github.com/JorisJonkers-dev/n8n/commit/75a659e64d4d8a81100eff5d73ba58ac6dcd2119))
+* **deps:** update minor and patch dependencies ([#59](https://github.com/JorisJonkers-dev/n8n/issues/59)) ([d0e2cca](https://github.com/JorisJonkers-dev/n8n/commit/d0e2ccad720bc13ac79148b5207c29bc43816bc4))
+* **deps:** update minor and patch dependencies ([#72](https://github.com/JorisJonkers-dev/n8n/issues/72)) ([9e8bdb8](https://github.com/JorisJonkers-dev/n8n/commit/9e8bdb8fbf3e62be4998f225939b54085044e72a))
+
 ## [2.46.5](https://github.com/JorisJonkers-dev/n8n/compare/v2.46.4...v2.46.5) (2026-11-12)
 
 
