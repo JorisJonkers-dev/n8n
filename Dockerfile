@@ -1,5 +1,5 @@
 # n8n with the OIDC sign-in hooks built in, so no deployment mounts executable code.
-FROM docker.io/n8nio/n8n:2.50.12@sha256:c3bbd8f0b599f729a494b6110e82f37ea7c3e3853ead29987942e9d5f5ef8efc
+FROM docker.io/n8nio/n8n:2.50.14@sha256:73e637a3698f1fe38b7d876e342010e8556c9c0cb20b9b5d5deeac391a8d0b8d
 
 COPY hooks/oidc.js /opt/n8n-hooks/oidc.js
 
